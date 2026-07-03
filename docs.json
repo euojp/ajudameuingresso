@@ -110,7 +110,7 @@
                 "group": "Novidades",
                 "icon": "lightbulb",
                 "pages": [
-                  "app"
+                  "organizador/app"
                 ]
               }
             ]
@@ -158,7 +158,12 @@
     },
     {
       "source": "/produtor/atualizacoes/app",
-      "destination": "/novidades/app",
+      "destination": "/organizador/app",
+      "permanent": true
+    },
+    {
+      "source": "/app",
+      "destination": "/organizador/app",
       "permanent": true
     }
   ],
