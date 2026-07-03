@@ -185,28 +185,7 @@
   "interaction": {
     "drilldown": true
   },
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "/participante",
-      "permanent": true
-    },
-    {
-      "source": "/introducao",
-      "destination": "/participante",
-      "permanent": true
-    },
-    {
-      "source": "/site",
-      "destination": "/produtor/atualizacoes/site",
-      "permanent": true
-    },
-    {
-      "source": "/app",
-      "destination": "/produtor/atualizacoes/app",
-      "permanent": true
-    }
-  ],
+  "redirects": [],
   "background": {
     "decoration": "gradient"
   }
