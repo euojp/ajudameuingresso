@@ -110,7 +110,7 @@
                 "group": "Novidades",
                 "icon": "lightbulb",
                 "pages": [
-                  "novidades/site",
+                  "app",
                   "novidades/app"
                 ]
               }
