@@ -105,6 +105,14 @@
                   "ajuda/politica-de-privacidade",
                   "ajuda/termos-de-uso"
                 ]
+              },
+              {
+                "group": "Novidades",
+                "icon": "lightbulb",
+                "pages": [
+                  "produtor/atualizacoes/site",
+                  "produtor/atualizacoes/app"
+                ]
               }
             ]
           }
@@ -130,17 +138,7 @@
                 ]
               },
               {
-                "tab": "Atualizações",
-                "groups": [
-                  {
-                    "group": "Novidades",
-                    "icon": "lightbulb",
-                    "pages": [
-                      "produtor/atualizacoes/site",
-                      "produtor/atualizacoes/app"
-                    ]
-                  }
-                ]
+                "tab": "Atualizações"
               },
               {
                 "tab": "Suporte",
