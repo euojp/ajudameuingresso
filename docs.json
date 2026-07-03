@@ -158,12 +158,7 @@
     },
     {
       "source": "/produtor/atualizacoes/app",
-      "destination": "/organizador/app",
-      "permanent": true
-    },
-    {
-      "source": "/app",
-      "destination": "/organizador/app",
+      "destination": "/novidades/app",
       "permanent": true
     }
   ],
