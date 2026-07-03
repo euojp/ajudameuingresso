@@ -110,8 +110,8 @@
                 "group": "Novidades",
                 "icon": "lightbulb",
                 "pages": [
-                  "produtor/atualizacoes/site",
-                  "produtor/atualizacoes/app"
+                  "novidades/site",
+                  "novidades/app"
                 ]
               }
             ]
@@ -150,6 +150,16 @@
     {
       "source": "/",
       "destination": "/introducao",
+      "permanent": true
+    },
+    {
+      "source": "/produtor/atualizacoes/site",
+      "destination": "/novidades/site",
+      "permanent": true
+    },
+    {
+      "source": "/produtor/atualizacoes/app",
+      "destination": "/novidades/app",
       "permanent": true
     }
   ],
