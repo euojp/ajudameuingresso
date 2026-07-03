@@ -117,43 +117,6 @@
             ]
           }
         ]
-      },
-      {
-        "product": "Produtor",
-        "languages": [
-          {
-            "language": "pt-BR",
-            "default": true,
-            "tabs": [
-              {
-                "tab": "Artigos",
-                "pages": [
-                  "produtor",
-                  {
-                    "group": "Artigos",
-                    "pages": [
-                      "produtor/artigos"
-                    ]
-                  }
-                ]
-              },
-              {
-                "tab": "Atualizações"
-              },
-              {
-                "tab": "Suporte",
-                "groups": [
-                  {
-                    "group": "Suporte",
-                    "pages": [
-                      "produtor/suporte"
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
       }
     ]
   },
