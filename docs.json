@@ -185,7 +185,13 @@
   "interaction": {
     "drilldown": true
   },
-  "redirects": [],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/introducao",
+      "permanent": true
+    }
+  ],
   "background": {
     "decoration": "gradient"
   }
