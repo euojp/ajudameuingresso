@@ -105,13 +105,6 @@
                   "ajuda/politica-de-privacidade",
                   "ajuda/termos-de-uso"
                 ]
-              },
-              {
-                "group": "Novidades",
-                "icon": "lightbulb",
-                "pages": [
-                  "app"
-                ]
               }
             ]
           }
